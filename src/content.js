@@ -1,7 +1,7 @@
 const content = {
   brand: '하우머치',
   navigationLabel: '주요 메뉴',
-  backToTopLabel: '맨 위로 이동',
+  backToTopLabel: 'Top',
   navigation: [
     { label: '서비스 소개', href: '#top' },
     { label: '이런 고민이 있나요?', href: '#problem' },
